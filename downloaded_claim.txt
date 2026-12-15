@@ -1,0 +1,17 @@
+INSURANCE CLAIM FORM
+
+Claimant Name: John Mathew
+Policy Number: POL-2026-1001
+Incident Date: 10 December 2026
+Claim Amount: AED 15,000
+
+Incident Description:
+The insured vehicle was involved in a collision
+with another vehicle at a traffic signal.
+The front bumper and headlights were damaged.
+
+Supporting Documents:
+Police report attached.
+Repair estimate attached.
+
+Claim Status: Submitted
